@@ -1,45 +1,171 @@
 [
-    {
-        "id" : 1,
-        "titulo" : "Clean Code",
-        "autor" : "Robert C. Martin",
-        "categoria" : "Programação",
-        "ano" : 2008    
-    },
-
-
-
-    {
-        "id" : 2,
-        "titulo" : "The Pragmatic Programmer",
-        "autor" : "Andrew Hunt e David Thomas",
-        "categoria" : "Programação",
-        "ano" : 1879    
-    }   ,
-
-
-
-    {
-        "id" : 3,
-        "titulo" : "Refactoring",
-        "autor" : "Martin Fowler",
-        "categoria" : "Programação",
-        "ano" : 1975   
-    }
-
+  {
+    "id": 1,
+    "titulo": "Clean Code",
+    "autor": "Robert C. Martin",
+    "categoria": "Programação",
+    "ano": 2008
+  },
+  {
+    "id": 3,
+    "titulo": "Text",
+    "autor": "Robert C. Martin",
+    "categoria": "Programação",
+    "ano": 2008
+  },
+  {
+    "id": 4,
+    "titulo": "Teste",
+    "autor": "Robert C. Martin",
+    "categoria": "Programação",
+    "ano": 2008
+  },
+  {
+    "id": 5,
+    "titulo": "HTML5 e CSS",
+    "autor": "Gustavo Guanabara",
+    "categoria": "Programação",
+    "ano": 2008
+  },
+  {
+    "id": 7,
+    "titulo": "HTML5 e CSS",
+    "autor": "Gustavo Guanabara",
+    "categoria": "Programação",
+    "ano": 2008
+  },
+  {
+    "id": 8,
+    "titulo": "HTML5 e CSS",
+    "autor": "Gustavo Guanabara",
+    "categoria": "Programação",
+    "ano": 2008
+  },
+  {
+    "id": 9,
+    "titulo": "HTML5 e CSS",
+    "autor": "Gustavo Guanabara",
+    "categoria": "Programação",
+    "ano": 2008
+  },
+  {
+    "id": 10,
+    "titulo": "HTML5 e CSS",
+    "autor": "Gustavo Guanabara",
+    "categoria": "Programação",
+    "ano": 2008
+  },
+  {
+    "id": 11,
+    "titulo": "HTML5 e CSS",
+    "autor": "Gustavo Guanabara",
+    "categoria": "Programação",
+    "ano": 2008,
+    "editora": "Aleph",
+    "numeroPaginas": 46
+  },
+  {
+    "id": 12,
+    "titulo": "The Pragmatic Programmer",
+    "autor": "Andrew Hunt e David Thomas",
+    "categoria": "Programação",
+    "ano": 1879,
+    "numeroPaginas": null
+  },
+  {
+    "id": 13,
+    "titulo": "The Pragmatic Programmer",
+    "autor": "Andrew Hunt e David Thomas",
+    "categoria": "Programação",
+    "ano": 1879,
+    "editora": "guia branca",
+    "numeroPaginas": 11
+  },
+  {
+    "id": 14,
+    "titulo": "The Pragmatic Programmer",
+    "autor": "Andrew Hunt e David Thomas",
+    "categoria": "Programação",
+    "ano": 1879,
+    "numeroPaginas": null
+  },
+  {
+    "id": 15,
+    "titulo": "HTML5 e CSS",
+    "autor": "Gustavo Guanabara",
+    "categoria": "Programação",
+    "ano": 2008,
+    "editora": "Aleph",
+    "numeroPaginas": 46
+  },
+  {
+    "id": 16,
+    "titulo": "HTML5 e CSS",
+    "autor": "Gustavo Guanabara",
+    "categoria": "Programação",
+    "ano": 2008,
+    "editora": "Aleph",
+    "numeroPaginas": 46
+  },
+  {
+    "id": 17,
+    "titulo": "HTML5 e CSS",
+    "autor": "Gustavo Guanabara",
+    "categoria": "Programação",
+    "ano": 2008,
+    "numeroPaginas": null
+  },
+  {
+    "id": 18,
+    "titulo": "Banco de dados",
+    "autor": "Esmari e Navath",
+    "categoria": "Programação",
+    "ano": 2008,
+    "editora": "São  Paulo",
+    "numeroPaginas": 20
+  },
+  {
+    "id": 19,
+    "titulo": "Banco de dados",
+    "autor": "Esmari e Navath",
+    "categoria": "Programação",
+    "ano": 2008,
+    "editora": "São  Paulo",
+    "numeroPaginas": 20
+  },
+  {
+    "id": 20,
+    "titulo": "Banco de dados",
+    "autor": "Esmari e Navath",
+    "categoria": "Programação",
+    "ano": 2008,
+    "editora": "SãoPaulo",
+    "numeroPaginas": 20
+  },
+  {
+    "id": 21,
+    "titulo": "Banco de dados",
+    "autor": "Esmari e Navath",
+    "categoria": "Programação",
+    "ano": 2008,
+    "numeroPaginas": null
+  },
+  {
+    "id": 22,
+    "titulo": "Banco de dados",
+    "autor": "Esmari e Navath",
+    "categoria": "Programação",
+    "ano": 2008,
+    "editora": "São  Paulo",
+    "numeroPaginas": 20
+  },
+  {
+    "id": 23,
+    "titulo": "Estrutura de Dados",
+    "autor": "Navath",
+    "categoria": "Algoritmos",
+    "ano": 2023,
+    "editora": "SãoPaulo",
+    "numeroPaginas": 20
+  }
 ]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
